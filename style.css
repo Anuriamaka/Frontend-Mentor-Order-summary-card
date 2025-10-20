@@ -1,0 +1,122 @@
+.body{
+    background-color: #E0E8FF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    @font-face {
+        font-family: Red_Hat-Display;
+    src: url(./RedHatDisplay-Bold.ttf);
+    }
+
+    font-family: "Red_Hat-Display";
+}
+
+
+
+.container{
+    margin-top: 60px;
+    height: 31rem;
+    width: 20rem;
+    background-color: white;
+    border-radius: 20px;
+}
+
+.image__section img{
+    height: 10rem;
+    width: 20rem;
+    border-start-start-radius: 20px;
+    border-start-end-radius: 20px;
+}
+
+
+.order__summary h1 {
+    font-size: 30px; 
+    text-align: center;
+    font-weight: 900;
+    color: hsl(223, 47%, 23%);
+}
+
+
+.text__section p{
+    text-align: center;
+    color:  hsl(224, 23%, 55%);
+    margin-bottom: 0;
+}
+
+.annualPlan__section{
+    justify-content: center;
+    display: flex;
+    gap: 80px;
+    align-items: center;
+    align-content: center;
+    background-color: hsl(225, 100%, 98%);
+    border-radius: 10px;
+    margin-top: o;
+    margin: 20px;
+    padding-top: 15px;
+}
+
+.Annual__plan{
+    display: flex;
+     align-items: center;
+    align-content: center;
+    gap: 10px;
+}
+
+.Annual__plan img{
+    height: 30px;
+}
+
+.Annual__Plan__text h2{
+    font-size: 15px;
+    color:  hsl(223, 47%, 23%);
+    margin-top:  0;  
+    margin-bottom: 5px;    
+    padding: 0;
+}
+
+.Annual__Plan__text p{
+    font-size: 15px;
+    color:  hsl(223, 47%, 23%);
+    margin-top: 0;      
+    padding: 0;
+}
+
+.change a {
+    text-decoration: none;
+    font-weight: 200;
+}
+
+.Payment button{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 100;
+    background-color: rgb(120, 92, 247);
+    border: none;
+    height: 34px;
+    width: 240px;
+    border-radius: 6px;
+    margin-left: 45px;
+    cursor: pointer;
+    transition: box-shadow 0.15;
+           
+}
+
+.Payment :hover{
+    box-shadow: 1px 18px 10px #E0E8FF;
+}
+
+ 
+.Cancel__order{
+    margin-top: 20px;
+    margin-left: 120px;
+      
+}
+
+.Cancel__order a {
+    color: hsl(223, 47%, 23%);
+    font-weight: 200;
+    text-decoration: none;
+}
+
