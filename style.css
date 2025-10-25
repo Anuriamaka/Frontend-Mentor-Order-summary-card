@@ -1,4 +1,7 @@
 .body{
+    background-image: url(./images/pattern-background-desktop.svg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
     background-color: #E0E8FF;
     display: flex;
     justify-content: center;
@@ -13,25 +16,27 @@
 }
 
 
-
 .container{
-    margin-top: 60px;
+    margin-top: 3.75rem;
     height: 31rem;
     width: 20rem;
     background-color: white;
-    border-radius: 20px;
+    border-style: solid;
+    border-width: 2px;
+    border-color: #E0E8FF;
+    border-radius: 1.25rem;
 }
 
 .image__section img{
     height: 10rem;
     width: 20rem;
-    border-start-start-radius: 20px;
-    border-start-end-radius: 20px;
+    border-start-start-radius: 1.25rem;
+    border-start-end-radius: 1.25rem;
 }
 
 
 .order__summary h1 {
-    font-size: 30px; 
+    font-size: 1.875rem; 
     text-align: center;
     font-weight: 900;
     color: hsl(223, 47%, 23%);
@@ -47,37 +52,37 @@
 .annualPlan__section{
     justify-content: center;
     display: flex;
-    gap: 80px;
+    gap: 5rem;
     align-items: center;
     align-content: center;
     background-color: hsl(225, 100%, 98%);
-    border-radius: 10px;
+    border-radius: .625rem;
     margin-top: o;
-    margin: 20px;
-    padding-top: 15px;
+    margin: 1.25rem;
+    padding-top: .9375rem;
 }
 
 .Annual__plan{
     display: flex;
      align-items: center;
     align-content: center;
-    gap: 10px;
+    gap: .625rem;
 }
 
 .Annual__plan img{
-    height: 30px;
+    height: 1.875rem;
 }
 
 .Annual__Plan__text h2{
-    font-size: 15px;
+    font-size: .9375rem;
     color:  hsl(223, 47%, 23%);
     margin-top:  0;  
-    margin-bottom: 5px;    
+    margin-bottom: .3125rem;    
     padding: 0;
 }
 
 .Annual__Plan__text p{
-    font-size: 15px;
+    font-size: .9375rem;
     color:  hsl(223, 47%, 23%);
     margin-top: 0;      
     padding: 0;
@@ -92,25 +97,25 @@
     color: white;
     font-family: Arial, Helvetica, sans-serif;
     font-weight: 100;
-    background-color: rgb(120, 92, 247);
+    background-color: rgb(42, 6, 202);
     border: none;
-    height: 34px;
-    width: 240px;
-    border-radius: 6px;
-    margin-left: 45px;
+    height: 2.125rem;
+    width: 15rem;
+    border-radius: .375rem;
+    margin-left: 2.8125rem;
     cursor: pointer;
     transition: box-shadow 0.15;
            
 }
 
 .Payment :hover{
-    box-shadow: 1px 18px 10px #E0E8FF;
+    box-shadow: .0625rem 1.125rem .625rem #E0E8FF;
 }
 
  
 .Cancel__order{
-    margin-top: 20px;
-    margin-left: 120px;
+    margin-top: 1.25rem;
+    margin-left: 7.5rem;
       
 }
 
